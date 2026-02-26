@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercice 3</title>
+</head>
+<body>
+  <h1>Exercice 3</h1>
+
+  <script>
+    // 1) constante TVA
+    const TAUX_TVA = 0.20;
+
+    // 2) prix HT
+    let prixHT = 150;
+
+    // 3) calculs
+    let montantTVA = TAUX_TVA * prixHT;
+    let prixTTC = prixHT + montantTVA;
+
+    // 4) affichage avec template literal (backticks)
+    console.log(`Prix HT : ${prixHT} € | TVA (20%) : ${montantTVA} € | Prix TTC : ${prixTTC} €`);
+
+    // 5) Si tu décommente cette ligne → erreur (normal)
+    // TAUX_TVA = 0.25;
+  </script>
+</body>
+</html>
